@@ -209,6 +209,12 @@ export const airdropService = {
     }
   },
 
+  // Add many airdrops at once, without Telegram notifications
+  importAirdrops: async (airdrops) => {
+    const response = await api.post('/airdrops/import', { airdrops });
+    return response.data;
+  },
+
   // Update existing airdrop
   updateAirdrop: async (id, airdropData, headers = {}, useEditButton = false) => {
     try {

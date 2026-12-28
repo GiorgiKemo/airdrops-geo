@@ -61,6 +61,43 @@ class AirdropService {
   }
 
   /**
+   * Add many airdrops. The whole list is validated before anything is saved,
+   * and titles that already exist are skipped.
+   * @param {Array<Object>} list - Airdrops, in the order they should be shown
+   * @returns {Promise<{created: number, skipped: number}>}
+   */
+  async importAirdrops(list) {
+    const existing = new Set((await Airdrop.find({}, 'title')).map((a) => a.title));
+    const latest = await Airdrop.findOne().sort({ airdropId: -1 });
+    let nextId = latest ? latest.airdropId + 1 : 1;
+    const now = Date.now();
+
+    const docs = [];
+    for (const [index, item] of list.entries()) {
+      const { _id, airdropId, telegram, views, updates, createdAt, updatedAt, ...fields } = item || {};
+      if (existing.has(fields.title)) continue;
+      existing.add(fields.title);
+
+      const doc = new Airdrop({
+        ...fields,
+        airdropId: nextId++,
+        skipTelegramNotification: true,
+        // Lists are sorted newest first, so earlier items get later times
+        createdAt: new Date(now - index * 1000),
+      });
+      try {
+        await doc.validate();
+      } catch (error) {
+        throw new Error(`Airdrop ${index + 1} (${fields.title || 'no title'}): ${error.message}`);
+      }
+      docs.push(doc);
+    }
+
+    await Airdrop.insertMany(docs);
+    return { created: docs.length, skipped: list.length - docs.length };
+  }
+
+  /**
    * Update an existing airdrop
    * @param {string} id - Airdrop ID
    * @param {Object} updateData - Data to update

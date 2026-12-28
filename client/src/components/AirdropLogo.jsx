@@ -86,14 +86,14 @@ const AirdropLogo = ({ airdrop, size = 'medium' }) => {
             loading="lazy"
           />
         ) : null}
-        {/* Default logo or fallback - first letter of token */}
+        {/* Default logo or fallback - first letter of the title */}
         <span
           className={`font-bold text-gray-600 dark:text-gray-300 ${
             size === 'large' ? 'text-3xl' : 'text-xl'
           }`}
           style={{ display: airdrop.logoUrl ? 'none' : 'block' }}
         >
-          {airdrop.token.charAt(0)}
+          {airdrop.title.charAt(0)}
         </span>
       </button>
 

@@ -1,0 +1,1002 @@
+[
+ {
+  "title": "GenLayer",
+  "token": "GEN",
+  "status": "claim",
+  "startDate": "2026-12-15",
+  "costType": "free",
+  "link": "https://genlayer.com",
+  "claimUrl": "https://airdrop.genlayer.com",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=genlayer.com&sz=128",
+  "description": "GenLayer is an AI-native blockchain where validators running different AI models settle contracts and disputes. GEN launched on 15 December 2026 and claims are open for wallets that registered by 31 October.",
+  "criteria": "1. Type airdrop.genlayer.com yourself and connect your registered wallet.\n2. Read the vesting choice first: claiming now pays 20% and gives up the other 80%.\n3. Claim, then bridge only with the official bridge.",
+  "socialLinks": {
+   "website": "https://genlayer.com",
+   "discord": "https://discord.gg/genlayerlabs",
+   "twitter": "https://x.com/GenLayer",
+   "telegram": "https://t.me/genlayer",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Grass Stage 2",
+  "token": "USDC",
+  "status": "claim",
+  "startDate": "2026-07-22",
+  "costType": "free",
+  "link": "https://grass.io",
+  "claimUrl": "https://app.grass.io/dashboard",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=grass.io&sz=128",
+  "description": "Grass pays people who share unused bandwidth. Stage 2 rewards are paid in USDC for activity between 14 October 2024 and 8 June 2026. No new GRASS is issued. The claim closes on 22 January 2027.",
+  "criteria": "1. Log in to the Grass dashboard with the account you used.\n2. Check your amount in the Allocation tab.\n3. Activate the in-app wallet and confirm the claim before 22 January 2027.\nNetwork fees come out of your allocation.",
+  "socialLinks": {
+   "website": "https://grass.io",
+   "discord": "https://discord.gg/getgrass",
+   "twitter": "https://x.com/grass",
+   "telegram": "https://t.me/grassannouncementschannel",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Jupiter Staking Rewards Q3 2026",
+  "token": "JUP",
+  "status": "claim",
+  "startDate": "2026-10-12",
+  "costType": "free",
+  "link": "https://jup.ag",
+  "claimUrl": "https://jup.ag/rewards/asr-2026-q3",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=jup.ag&sz=128",
+  "description": "Jupiter is a Solana trading aggregator. Its Active Staking Rewards for July to September 2026 share 50 million JUP between stakers. The window closes around 12 January 2027, so claim by the 11th.",
+  "criteria": "You qualify with an average stake of at least 50 JUP across the quarter.\n1. Open the Q3 rewards page with the wallet that held your stake.\n2. Keep a little SOL for fees and claim.\nRewards are not sent automatically.",
+  "socialLinks": {
+   "website": "https://jup.ag",
+   "discord": "https://discord.gg/jup",
+   "twitter": "https://x.com/JupiterExchange",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Predict.fun Season 1",
+  "token": "PREDICT",
+  "status": "claim",
+  "startDate": "2026-12-11",
+  "costType": "free",
+  "link": "https://predict.fun",
+  "claimUrl": "https://predict.fun",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=predict.fun&sz=128",
+  "description": "Predict.fun is a prediction market on BNB Chain. Season 1 users can claim PREDICT until about 10 January 2027. Tokens vest in 12 monthly parts, and Season 2 points are already being paid weekly.",
+  "criteria": "1. Log in with your Season 1 account and claim PREDICT.\n2. Come back each month to claim the next part.\nEarning Season 2 points needs a USDT deposit and trading.",
+  "socialLinks": {
+   "website": "https://predict.fun",
+   "discord": "",
+   "twitter": "https://x.com/predictdotfun",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "USD.AI Season 2",
+  "token": "CHIP",
+  "status": "claim",
+  "startDate": "2026-10-15",
+  "costType": "paid",
+  "link": "https://usd.ai",
+  "claimUrl": "https://usd.ai",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=usd.ai&sz=128",
+  "description": "USD.AI is a stablecoin protocol that lends against GPU computing hardware. Season 2 CHIP can be claimed on Arbitrum until 31 January 2027. Season 3 runs until 14 April 2027.",
+  "criteria": "1. Connect the wallet you used in Season 2 and check your CHIP.\n2. Claim before 31 January 2027, after which it is forfeited.\n3. For Season 3, mint or stake USDai on Arbitrum. That needs USDC and a little ETH.",
+  "socialLinks": {
+   "website": "https://usd.ai",
+   "discord": "",
+   "twitter": "https://x.com/USDai_Official",
+   "telegram": "https://t.me/usdaiofficial",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Axis Robotics",
+  "token": "AXIS",
+  "status": "claim",
+  "startDate": "2026-10-21",
+  "costType": "free",
+  "link": "https://axisrobotics.ai",
+  "claimUrl": "https://airdrop.axisrobotics.ai",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=axisrobotics.ai&sz=128",
+  "description": "Axis Robotics collects robot training data on Base. Users steer simulated robot arms in the browser to earn AXIS. The launch allocation can be claimed until 21 January 2027, and new rewards are paid weekly.",
+  "criteria": "1. Claim your launch allocation before 21 January 2027.\n2. To earn more, complete tasks rated 2 stars or higher in the Axis Hub.\n3. Sign each run, then claim on Saturdays.\nClaims need a little ETH on Base.",
+  "socialLinks": {
+   "website": "https://axisrobotics.ai",
+   "discord": "https://discord.gg/axisrobotics",
+   "twitter": "https://x.com/axisrobotics",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Ritual",
+  "token": "RITUAL",
+  "status": "claim",
+  "startDate": "2026-10-26",
+  "costType": "free",
+  "link": "https://ritual.net",
+  "claimUrl": "https://airdrop.ritualfoundation.org",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=ritual.net&sz=128",
+  "description": "Ritual is a blockchain for AI agents that hold their own keys and run on their own. Mainnet and claims opened on 26 October 2026, with 50 million RITUAL set aside for early supporters. The team has not announced a closing date.",
+  "criteria": "For Infernet node runners, Frenrug users and long-term Discord members.\n1. Open the claim page and connect the eligible wallet.\n2. Add Ritual Mainnet (chain ID 784) if asked.\n3. Review and approve the claim.",
+  "socialLinks": {
+   "website": "https://ritual.net",
+   "discord": "",
+   "twitter": "https://x.com/ritualnet",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Ethena Season 6",
+  "token": "ENA",
+  "status": "claim",
+  "startDate": "2026-03-26",
+  "costType": "free",
+  "link": "https://ethena.fi",
+  "claimUrl": "https://claim.ethena.fi",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=ethena.fi&sz=128",
+  "description": "Ethena is the protocol behind the USDe synthetic dollar. Season 6 ran from 26 March to 30 September 2026 and is the last season of its rewards program. No claim closing date is published, so claim soon.",
+  "criteria": "1. Type claim.ethena.fi yourself.\n2. Connect the wallet you used in Season 6.\n3. Check your ENA and any vesting terms, then claim.\nKeep some ETH for gas.",
+  "socialLinks": {
+   "website": "https://ethena.fi",
+   "discord": "https://discord.com/invite/cepXWnXHaa",
+   "twitter": "https://x.com/ethena_labs",
+   "telegram": "https://t.me/ethena_labs",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Collector Crypt",
+  "token": "CARDS",
+  "status": "claim",
+  "startDate": "2026-12-04",
+  "costType": "paid",
+  "link": "https://collectorcrypt.com",
+  "claimUrl": "https://claim.collectorcrypt.com",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=collectorcrypt.com&sz=128",
+  "description": "Collector Crypt turns graded trading cards into redeemable NFTs on Solana. It gives CARDS to active users in repeated drops. The latest, on 4 December 2026, was 10 million CARDS.",
+  "criteria": "1. Connect the Solana wallet you used on Collector Crypt and claim.\n2. Keep about 0.003 SOL for fees.\n3. Future drops depend on opening packs or holding CARDS, which costs money.",
+  "socialLinks": {
+   "website": "https://collectorcrypt.com",
+   "discord": "https://discord.gg/jRdv3UxgV2",
+   "twitter": "https://x.com/Collector_Crypt",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Infinex Craterun",
+  "token": "INX",
+  "status": "claim",
+  "startDate": "2026-01-30",
+  "costType": "paid",
+  "link": "https://infinex.xyz",
+  "claimUrl": "https://infinex.xyz/craterun",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=infinex.xyz&sz=128",
+  "description": "Infinex is a crypto account that uses passkeys and works across more than 20 chains. INX launched on 30 January 2026. Unused Craterun vouchers expire on 30 January 2027.",
+  "criteria": "1. Log in to your Infinex account.\n2. Redeem Craterun vouchers before 30 January 2027.\n3. New vouchers come from trading perps with real money.",
+  "socialLinks": {
+   "website": "https://infinex.xyz",
+   "discord": "https://discord.gg/infinex",
+   "twitter": "https://x.com/infinex_app",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Variational",
+  "token": "VAR",
+  "status": "upcoming",
+  "startDate": "2027-01-20",
+  "costType": "paid",
+  "link": "https://omni.variational.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=variational.io&sz=128",
+  "description": "Variational runs Omni, a perpetuals exchange with no trading fees. VAR launches on 20 January 2027, and 32% of the supply goes to points holders. People in the US, Canada and some other countries are excluded.",
+  "criteria": "1. Connect the wallet that holds your points in Omni.\n2. Sign the airdrop terms before 7 January 2027 to receive VAR at launch. Late sign-ups close on 27 February.\n3. The last points are paid on 15 January.\nSigning is free. Earning points means trading real USDC.",
+  "socialLinks": {
+   "website": "https://variational.io",
+   "discord": "https://discord.gg/variational",
+   "twitter": "https://x.com/variational_io",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Polymarket",
+  "token": "POLY",
+  "status": "upcoming",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://polymarket.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=polymarket.com&sz=128",
+  "description": "Polymarket is a large prediction market that settles in USDC on Polygon. Its marketing chief has said a POLY token and airdrop will come. No date, rules or snapshot have been published.",
+  "criteria": "There are no official criteria yet.\nPeople preparing for it trade in several categories and provide liquidity with real USDC.\nAny POLY claim page you see today is fake.",
+  "socialLinks": {
+   "website": "https://polymarket.com",
+   "discord": "https://discord.gg/hGYPGru",
+   "twitter": "https://x.com/polymarket",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "OpenSea",
+  "token": "SEA",
+  "status": "upcoming",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://opensea.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=opensea.io&sz=128",
+  "description": "OpenSea is a marketplace for NFTs and tokens. Its SEA token is confirmed, with half the supply meant for the community. The 30 March 2026 launch was postponed and there is no new date.",
+  "criteria": "1. Create an account and link the wallets you have used on OpenSea.\n2. Check the Rewards tab for your activity.\n3. Wait for the official date. SEA has not launched, so ignore claim links.",
+  "socialLinks": {
+   "website": "https://opensea.io",
+   "discord": "",
+   "twitter": "https://x.com/opensea",
+   "telegram": "https://t.me/officialopensea",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Jumper",
+  "token": "JUMP",
+  "status": "upcoming",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://jumper.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=jumper.xyz&sz=128",
+  "description": "Jumper finds routes for swaps and bridges across many chains. Its JUMP launch moved to the first quarter of 2027. Users at Loyalty Pass level 17 or higher on 1 December 2026 qualified for the airdrop.",
+  "criteria": "1. Connect your wallet and check your Loyalty Pass level and allocation.\n2. Watch the official X account for the claim page.\nThe snapshot has been taken, so new activity does not count toward it.",
+  "socialLinks": {
+   "website": "https://jumper.xyz",
+   "discord": "https://discord.gg/jumperexchange",
+   "twitter": "https://x.com/jumperapp",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "RISEx",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-07-20",
+  "costType": "paid",
+  "link": "https://rise.trade",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=rise.trade&sz=128",
+  "description": "RISEx is an onchain perpetuals and spot exchange on RISE Chain. Season 1 pays 200,000 points a week until the end of June 2027 at the latest. A token has not been announced.",
+  "criteria": "1. Sign up with a wallet or Google.\n2. Deposit USDC and enable trading.\n3. Trade, then check your points after the Tuesday drop.",
+  "socialLinks": {
+   "website": "https://rise.trade",
+   "discord": "https://discord.gg/Erc2agMD6h",
+   "twitter": "https://x.com/risextrade",
+   "telegram": "https://t.me/risexannouncement",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Arcus",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-07-01",
+  "costType": "paid",
+  "link": "https://arcus.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=arcus.xyz&sz=128",
+  "description": "Arcus is a self-custody exchange for tokenized stocks and perps on Robinhood Chain, built by dYdX Labs with Robinhood Crypto. A token is planned by 1 July 2027. The airdrop is not confirmed. Closed to the US, Canada and the UK.",
+  "criteria": "1. Sign up and deposit USDC, USDT or BTC.\n2. Trade stock tokens on spot.\n3. Get an invite code to unlock perps.\nPoints are paid every Wednesday.",
+  "socialLinks": {
+   "website": "https://arcus.xyz",
+   "discord": "https://discord.gg/arcus",
+   "twitter": "https://x.com/arcus_xyz",
+   "telegram": "https://t.me/Arcus_Official",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Metric",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-10-15",
+  "costType": "paid",
+  "link": "https://metric.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=metric.xyz&sz=128",
+  "description": "Metric is an exchange for tokenized stocks, real-world assets and crypto on Base, Ethereum, BNB Chain and Robinhood Chain. An official points program is live. No token has been announced.",
+  "criteria": "1. Fund a wallet on Base with ETH for gas.\n2. Trade, add liquidity or launch a pool.\n3. Points for each week are paid on Thursday.",
+  "socialLinks": {
+   "website": "https://metric.xyz",
+   "discord": "https://discord.gg/metricxyz",
+   "twitter": "https://x.com/metricxyz",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Lighter Guild Duels",
+  "token": "LIT",
+  "status": "active",
+  "startDate": "2026-12-21",
+  "costType": "paid",
+  "link": "https://lighter.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=lighter.xyz&sz=128",
+  "description": "Lighter is a zero-knowledge exchange for perps and spot on Ethereum. The main LIT airdrop was paid in December 2025. Guild Duels run until 18 January 2027, with extra weekly rewards for traders.",
+  "criteria": "1. Connect an EVM wallet and buy LIT to stake.\n2. Join or form a guild of three or more people with verified X accounts.\n3. Each duel stake is at least $1,000, so this suits experienced traders.",
+  "socialLinks": {
+   "website": "https://lighter.xyz",
+   "discord": "https://discord.gg/lighterxyz",
+   "twitter": "https://x.com/Lighter_xyz",
+   "telegram": "https://t.me/lighter_announcements",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Titan Exchange Testnet",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://titanx.cc",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=titanx.cc&sz=128",
+  "description": "Titan Exchange is a perpetuals exchange on Canton Network. Its testnet pays weekly points and costs nothing. No token is announced. It is not the same project as Titan on Solana.",
+  "criteria": "1. Join the waitlist with your wallet.\n2. Open the testnet with the same wallet and claim test USDC.\n3. Enter a referral code, enable trading and place an order.\nCheck the address: many fake \"titanx\" sites exist.",
+  "socialLinks": {
+   "website": "https://titanx.cc",
+   "discord": "",
+   "twitter": "https://x.com/TitanExchange_",
+   "telegram": "https://t.me/TitanXAnnouncements",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Arch Prime Season 1",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-12-22",
+  "costType": "free",
+  "link": "https://arch.network",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=arch.network&sz=128",
+  "description": "Arch builds a Bitcoin-based chain and Arch Prime, an onchain brokerage account. Season 1 shares 250,000 Arch Points a week. No token or airdrop has been announced.",
+  "criteria": "1. Join the Arch Prime waitlist for free.\n2. Sign in with a Bitcoin wallet, Google or email to earn 1 point a day.\n3. A BTC or USDC deposit raises your rate but is optional.",
+  "socialLinks": {
+   "website": "https://arch.network",
+   "discord": "https://discord.com/invite/arch",
+   "twitter": "https://x.com/arch",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Amadeus Protocol",
+  "token": "AMA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://ama.one",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=ama.one&sz=128",
+  "description": "Amadeus is a layer 1 network for AI agents. Its second points season, \"Road to TGE\", is live with boosted points until 3 January 2027. The launch date and the airdrop are not confirmed.",
+  "criteria": "1. Connect an EVM wallet on AMA Hub.\n2. Install the Amadeus Wallet and link both.\n3. Trade weekly and complete the social quests.\nMost points come from trading, which needs funds.",
+  "socialLinks": {
+   "website": "https://ama.one",
+   "discord": "https://discord.gg/Cus2RwrhXB",
+   "twitter": "https://x.com/ama_protocol",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Ink",
+  "token": "INK",
+  "status": "active",
+  "startDate": "2026-04-13",
+  "costType": "paid",
+  "link": "https://inkonchain.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=inkonchain.com&sz=128",
+  "description": "Ink is an Ethereum layer 2 built by Kraken. The INK airdrop is planned, with 1 billion tokens in total and a launch target of the first quarter of 2027.",
+  "criteria": "1. Trade on Kraken Pro with a verified account.\n2. Move funds to Ink.\n3. Use Ink apps such as Tydro and Nado.\nPoints are added weekly.",
+  "socialLinks": {
+   "website": "https://inkonchain.com",
+   "discord": "",
+   "twitter": "https://x.com/inkonchain",
+   "telegram": "https://t.me/inkonchain",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Flop Labs Testnet",
+  "token": "FLOP",
+  "status": "active",
+  "startDate": "2026-11-30",
+  "costType": "free",
+  "link": "https://flop.finance",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=flop.finance&sz=128",
+  "description": "Flop is a settlement network for AI agents, led by Arthur Hayes. Testnet activity since 30 November 2026 earns vouchers for up to 90 days. The FLOP token is not live yet and the mainnet target is early 2027.",
+  "criteria": "1. Install a supported Flop client.\n2. Claim test FLOP from the faucet.\n3. Use it in Flop Chat, mine with a GPU or run a validator.\nTest FLOP has no value.",
+  "socialLinks": {
+   "website": "https://flop.finance",
+   "discord": "",
+   "twitter": "https://x.com/flop_labs",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Ammora Season 2",
+  "token": "AMM",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://ammora.org",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=ammora.org&sz=128",
+  "description": "Ammora provides liquidity tools for token markets on the GIWA network. Season 2 runs on the GIWA Sepolia testnet and is free. The airdrop is not confirmed.",
+  "criteria": "1. Add GIWA Sepolia to your wallet and get test ETH.\n2. Complete the daily missions: deposit, swap and stake tAMM.\n3. Finish the one-time social tasks.",
+  "socialLinks": {
+   "website": "https://ammora.org",
+   "discord": "",
+   "twitter": "https://x.com/AmmoraHQ",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Nova Markets",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://nova.markets",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=nova.markets&sz=128",
+  "description": "Nova is a perpetuals exchange built on Hyperliquid. Traders earn Conviction Points and use them to back new markets, which can pay a share of fees in USDC. No separate token is announced.",
+  "criteria": "1. Connect a wallet and deposit USDC.\n2. Trade to earn Conviction Points.\n3. Use the points to back a proposed market.",
+  "socialLinks": {
+   "website": "https://nova.markets",
+   "discord": "",
+   "twitter": "https://x.com/novadotmarkets",
+   "telegram": "https://t.me/novadotmarkets",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Tydro",
+  "token": "INK",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://tydro.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=tydro.com&sz=128",
+  "description": "Tydro is a lending market on the Ink chain, powered by Aave. Lending and borrowing earns TydroInkPoints, which count toward the INK airdrop. Season 2 has run since September 2026.",
+  "criteria": "1. Bridge funds to Ink and keep ETH for gas.\n2. Supply stablecoins, WETH or kBTC.\n3. Borrow carefully and stay well above the liquidation level.\n4. Track points on Merkl.",
+  "socialLinks": {
+   "website": "https://tydro.com",
+   "discord": "",
+   "twitter": "https://x.com/tydroHQ",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Zano Quest",
+  "token": "ZANO",
+  "status": "active",
+  "startDate": "2026-12-01",
+  "costType": "free",
+  "link": "https://zano.org",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=zano.org&sz=128",
+  "description": "Zano is a blockchain with private transactions by default. Zano Quest is a monthly program that pays a share of a ZANO pool for learning and content tasks.",
+  "criteria": "You need an X account at least 90 days old with 50 followers that follows @zano_project.\n1. Sign in with X.\n2. Finish the lessons and tasks.\n3. Redeem your XP before the month ends.",
+  "socialLinks": {
+   "website": "https://zano.org",
+   "discord": "https://discord.gg/wE3rmYY",
+   "twitter": "https://x.com/zano_project",
+   "telegram": "https://t.me/zanocoin",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Cancore Genesis Season 1",
+  "token": "CNRX",
+  "status": "active",
+  "startDate": "2026-12-10",
+  "costType": "paid",
+  "link": "https://cancore.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=cancore.io&sz=128",
+  "description": "Cancore is a self-custody trading platform on Canton Network. Genesis Points count toward its planned CNRX token, with a new drop every Friday. The snapshot and launch dates are not announced.",
+  "criteria": "1. Connect your wallet, X and Discord.\n2. Make swaps, trades or transfers.\n3. Liquidity starts to earn after 72 hours.\nContent tasks are free. Trading needs funds.",
+  "socialLinks": {
+   "website": "https://cancore.io",
+   "discord": "https://discord.gg/cancore",
+   "twitter": "https://x.com/cancore",
+   "telegram": "https://t.me/cancore_chat",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "dFusion AI Testnet",
+  "token": "DFSN",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://dfusion.ai",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=dfusion.ai&sz=128",
+  "description": "dFusion AI is building an open knowledge network for AI. Testers earn rewards for asking questions, adding knowledge and creating a digital persona. DFSN has not launched yet.",
+  "criteria": "1. Sign up on the testnet.\n2. Create your persona and complete the human check.\n3. Upload knowledge and use Fusion Intelligence.\nLaunching a persona is optional and costs about $8 to $11.",
+  "socialLinks": {
+   "website": "https://dfusion.ai",
+   "discord": "",
+   "twitter": "https://x.com/dFusionAI",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Taco",
+  "token": "TLP",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://taco.trade",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=taco.trade&sz=128",
+  "description": "Taco is a perpetuals exchange on BNB Chain. Losing trades mint TLP, a share of the protocol vault. No separate airdrop is announced. Closed to the US, mainland China and Singapore.",
+  "criteria": "1. Connect an EVM wallet and deposit at least 10 USDT or USDC.\n2. Turn on one-click trading.\n3. Trade BTC, ETH or BNB.\nVery high leverage can wipe out a deposit quickly.",
+  "socialLinks": {
+   "website": "https://taco.trade",
+   "discord": "https://discord.com/invite/G6xt6dkG3y",
+   "twitter": "https://x.com/tacotrade_x",
+   "telegram": "https://t.me/tacotrade_x",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Vperp Testnet",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-12-18",
+  "costType": "free",
+  "link": "https://vperp.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=vperp.io&sz=128",
+  "description": "Vperp is a perpetuals exchange on its own blockchain with post-quantum security. The testnet is free and opened on 18 December 2026. No token or airdrop has been announced.",
+  "criteria": "1. Connect a wallet and claim 1,000 test USDC.\n2. Move it from Spot to Perps.\n3. Place a limit order, then open and close a position.\n4. Join the mainnet waitlist.",
+  "socialLinks": {
+   "website": "https://vperp.io",
+   "discord": "",
+   "twitter": "https://x.com/vperp_io",
+   "telegram": "https://t.me/VPerp_io",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Mulle Early Access",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-11-23",
+  "costType": "free",
+  "link": "https://mulle.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=mulle.io&sz=128",
+  "description": "Mulle brings income from government bonds and private credit onchain. Its free Early Access campaign gives points for simple tasks and a testnet deposit. No token is announced.",
+  "criteria": "1. Join the waitlist with your wallet.\n2. Link X, follow and repost.\n3. Pass the short quiz.\n4. Deposit at least 10 test USDC.",
+  "socialLinks": {
+   "website": "https://mulle.io",
+   "discord": "https://discord.gg/UQYH2Y278N",
+   "twitter": "https://x.com/MulleProtocol",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Kenomic Testnet",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://kenomic.ai",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=kenomic.ai&sz=128",
+  "description": "Kenomic is an AI tool for designing, testing and launching tokens. Its testnet points program on Arbitrum Sepolia is free. Mainnet is planned for 2027 and no token is announced.",
+  "criteria": "1. Sign in and link email and X first.\n2. Get test funds.\n3. Design a token, simulate it and launch it on testnet.\n4. Trade test tokens and finish the weekly quests.",
+  "socialLinks": {
+   "website": "https://kenomic.ai",
+   "discord": "",
+   "twitter": "https://x.com/KenomicAI",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Antseed",
+  "token": "ANTS",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://antseed.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=antseed.com&sz=128",
+  "description": "Antseed is a peer-to-peer market for AI models on Base. People who pay for AI requests earn ANTS, which can be claimed every Thursday.",
+  "criteria": "1. Install the desktop app or command line tool.\n2. Add at least 1 USDC on Base.\n3. Make paid AI requests.\n4. Claim ANTS on Thursday.\nFree models earn nothing.",
+  "socialLinks": {
+   "website": "https://antseed.com",
+   "discord": "",
+   "twitter": "https://x.com/antseed",
+   "telegram": "https://t.me/antseed",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "NullMask Season One",
+  "token": "MASK",
+  "status": "active",
+  "startDate": "2026-10-19",
+  "costType": "paid",
+  "link": "https://nullmask.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=nullmask.io&sz=128",
+  "description": "NullMask adds a private balance to an ordinary EVM wallet for confidential transfers and swaps. Season One points are paid in MASK and end around 17 January 2027.",
+  "criteria": "1. Connect your wallet and sign the account message.\n2. Deposit supported assets into your private balance.\n3. Hold them for daily points.\n4. Link a Solana wallet to receive MASK.",
+  "socialLinks": {
+   "website": "https://nullmask.io",
+   "discord": "",
+   "twitter": "https://x.com/NullMaskio",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Teneo Protocol",
+  "token": "TENEO",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://teneo-protocol.ai",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=teneo-protocol.ai&sz=128",
+  "description": "Teneo is a network of AI agents that turns public data into structured data. Running its Beacon app earns points before the TENEO launch, planned for the first quarter of 2027.",
+  "criteria": "1. Create an account on the Teneo Hub.\n2. Install the Beacon app and link a wallet and X.\n3. Reach 72 hours of uptime in total.",
+  "socialLinks": {
+   "website": "https://teneo-protocol.ai",
+   "discord": "https://discord.gg/teneoprotocol",
+   "twitter": "https://x.com/teneo_protocol",
+   "telegram": "https://t.me/teneo_official_announcements",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Doma Protocol Season 1",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://app.doma.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=doma.xyz&sz=128",
+  "description": "Doma turns internet domain names into tokens that can be traded. Season 1 has a points leaderboard and weekly quests worth 1,000 to 3,000 points. No token is announced.",
+  "criteria": "1. Create an account and connect a wallet.\n2. Complete the social quests for free.\n3. Trade, mint or stake domain tokens for more points, which needs funds.",
+  "socialLinks": {
+   "website": "https://doma.xyz",
+   "discord": "",
+   "twitter": "https://x.com/domaprotocol",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Decibel Season 1",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://decibel.trade",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=decibel.trade&sz=128",
+  "description": "Decibel is an onchain trading platform on Aptos with perps, spot and vaults. Season 1 points, called Amps, are live. A token launch is expected, but no exact date is published.",
+  "criteria": "1. Create an account and deposit.\n2. Trade across several markets.\n3. Add liquidity to the DLP vault for more Amps.",
+  "socialLinks": {
+   "website": "https://decibel.trade",
+   "discord": "https://discord.gg/decibel",
+   "twitter": "https://x.com/decibeltrade",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "ZeruAI Zaps",
+  "token": "ZERU",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://zeruai.org",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=zeruai.org&sz=128",
+  "description": "ZeruAI scores wallets by their onchain behaviour. Its Zaps points reward activity and referrals ahead of the ZERU token. The launch date is not announced.",
+  "criteria": "1. Sign up and connect your active wallets.\n2. Finish the welcome quests.\n3. Mint your zScore.\nTrading campaigns are optional and need USDC.",
+  "socialLinks": {
+   "website": "https://zeruai.org",
+   "discord": "https://discord.com/invite/XkYjDGVwJQ",
+   "twitter": "https://x.com/zerufinance",
+   "telegram": "https://t.me/zerufinancediscussions",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "SoSoValue SSI Ascent",
+  "token": "SOSO",
+  "status": "active",
+  "startDate": "2026-11-17",
+  "costType": "paid",
+  "link": "https://sosovalue.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=sosovalue.com&sz=128",
+  "description": "SoSoValue is a crypto research and index platform. Ascent Epoch 1 rewards people who hold or stake its SSI index tokens until 16 May 2027. SOSO is already trading.",
+  "criteria": "1. Create an account and add ValueChain to your wallet.\n2. Buy an SSI index token with USDC.\n3. Stake it to earn more points than holding.\nWithdrawals take 14 days.",
+  "socialLinks": {
+   "website": "https://sosovalue.com",
+   "discord": "",
+   "twitter": "https://x.com/SoSoValueCrypto",
+   "telegram": "https://t.me/SoSoValueCommunity",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Clocked Countdown Cup",
+  "token": "USDC",
+  "status": "active",
+  "startDate": "2026-12-01",
+  "costType": "free",
+  "link": "https://getclocked.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=getclocked.com&sz=128",
+  "description": "Clocked is a Solana platform for daily stock spreads. The Countdown Cup is a free paper-trading contest with a $100,000 championship prize. It is a contest, not a token airdrop.",
+  "criteria": "1. Sign in with X and enter an invite code.\n2. Trade virtual coins in each round.\n3. Enter by 5 February 2027. The final is 7 to 12 February.\nWinners must pass an identity check. US residents cannot win.",
+  "socialLinks": {
+   "website": "https://getclocked.com",
+   "discord": "",
+   "twitter": "https://x.com/getclocked",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "XStable",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://xstable.ai",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=xstable.ai&sz=128",
+  "description": "XStable is a platform on Solana for trading gold, silver and currencies onchain. It says Contribution Points will be the basis for its token airdrop. The launch date is not announced.",
+  "criteria": "1. Use one wallet for everything.\n2. Deposit USDC, USDT or SOL.\n3. Trade metals or currencies to earn points.\n4. Invite friends for extra points.",
+  "socialLinks": {
+   "website": "https://xstable.ai",
+   "discord": "",
+   "twitter": "https://x.com/XStableAI",
+   "telegram": "https://t.me/XStableRWA",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "FBYT Rewards Hub",
+  "token": "FBYT",
+  "status": "active",
+  "startDate": "",
+  "costType": "free",
+  "link": "https://fbyt.io",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=fbyt.io&sz=128",
+  "description": "FBYT lets managers run trading vaults on Solana that anyone can follow. Its Rewards Hub gives points for 27 tasks, and 20 of them need no deposit. The FBYT token is already live.",
+  "criteria": "1. Join the program with a Solana wallet.\n2. Complete your profile and link your socials.\n3. Finish the free tasks.\nVault tasks need USDC.",
+  "socialLinks": {
+   "website": "https://fbyt.io",
+   "discord": "https://discord.gg/fbyt",
+   "twitter": "https://x.com/FBYTio",
+   "telegram": "https://t.me/FBYTofficial",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Pacifica",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2025-09-04",
+  "costType": "paid",
+  "link": "https://pacifica.fi",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=pacifica.fi&sz=128",
+  "description": "Pacifica is a perpetuals exchange with self-custody on Solana. It pays 10 million points a week for real trading. No token has been confirmed.",
+  "criteria": "1. Deposit USDC from Solana or Arbitrum.\n2. Trade regularly. Wash trading does not count.\n3. Points are paid every Thursday.",
+  "socialLinks": {
+   "website": "https://pacifica.fi",
+   "discord": "https://discord.gg/pacifica",
+   "twitter": "https://x.com/pacifica_fi",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "N1 Points Season 1",
+  "token": "TBA",
+  "status": "active",
+  "startDate": "2026-08-10",
+  "costType": "paid",
+  "link": "https://n1.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=n1.xyz&sz=128",
+  "description": "N1 is a layer 1 blockchain built for trading. Season 1 pays 75 million points a week for 26 weeks from 10 August 2026. No token has been announced.",
+  "criteria": "1. Sign up in the N1 app.\n2. Fund the account from Solana, Ethereum, Arbitrum or Base.\n3. Trade and track your points on the Rewards page.",
+  "socialLinks": {
+   "website": "https://n1.xyz",
+   "discord": "https://discord.gg/N1Chain",
+   "twitter": "https://x.com/N1Chain",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "BULK",
+  "token": "BULK",
+  "status": "active",
+  "startDate": "2026-09-05",
+  "costType": "paid",
+  "link": "https://bulk.trade",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=bulk.trade&sz=128",
+  "description": "BULK is a perpetuals exchange on Solana. A co-founder has said 30% of the token supply will go to users. Trading earns AURA points. The snapshot and launch dates are not announced.",
+  "criteria": "1. Get access with a referral link.\n2. Fund your account with USDC on Solana.\n3. Trade to earn AURA.\nLeverage carries a real risk of loss.",
+  "socialLinks": {
+   "website": "https://bulk.trade",
+   "discord": "https://discord.gg/bulk",
+   "twitter": "https://x.com/bulktrade",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Huma Finance Season 7",
+  "token": "HUMA",
+  "status": "active",
+  "startDate": "",
+  "costType": "paid",
+  "link": "https://huma.finance",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=huma.finance&sz=128",
+  "description": "Huma finances payment companies with stablecoins on Solana. Season 7 is running now. Season 6 users should claim their HUMA by 30 December 2026.",
+  "criteria": "1. Season 6 users: claim at claim.huma.finance before 31 December.\n2. For Season 7, deposit USDC or stake HUMA to earn Feathers.\nKeep some SOL for fees.",
+  "socialLinks": {
+   "website": "https://huma.finance",
+   "discord": "https://discord.com/invite/humafinance",
+   "twitter": "https://x.com/humafinance",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "edgeX Trade to Earn",
+  "token": "EDGE",
+  "status": "active",
+  "startDate": "2026-03-31",
+  "costType": "paid",
+  "link": "https://edgex.exchange",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=edgex.exchange&sz=128",
+  "description": "edgeX is a perpetuals exchange on its own EDGE Chain. The main airdrop was paid in March 2026. Trade to Earn still returns fees to traders in USDC and EDGE.",
+  "criteria": "1. Connect a wallet and deposit USDC.\n2. Trade perps to get part of your fees back.\nThe main airdrop claim is closed.",
+  "socialLinks": {
+   "website": "https://edgex.exchange",
+   "discord": "",
+   "twitter": "https://x.com/edgeX_exchange",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "MegaETH Terminal",
+  "token": "MEGA",
+  "status": "ended",
+  "startDate": "2026-04-30",
+  "costType": "free",
+  "link": "https://megaeth.com",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=megaeth.com&sz=128",
+  "description": "MegaETH is a fast Ethereum-compatible blockchain. Its MEGA token went live on 30 April 2026. The Terminal rewards program closed on 21 May and the last rewards were paid in July 2026.",
+  "criteria": "Ended. Rewards went to eligible Terminal users who linked a wallet by 10 June 2026.\nNo new airdrop has been announced.",
+  "socialLinks": {
+   "website": "https://megaeth.com",
+   "discord": "https://discord.gg/megaeth",
+   "twitter": "https://x.com/megaeth",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ },
+ {
+  "title": "Pharos",
+  "token": "PROS",
+  "status": "ended",
+  "startDate": "2026-04-28",
+  "costType": "free",
+  "link": "https://pharos.xyz",
+  "claimUrl": "",
+  "logoUrl": "https://www.google.com/s2/favicons?domain=pharos.xyz&sz=128",
+  "description": "Pharos is a layer 1 blockchain for real-world assets and payments. PROS launched in April 2026. The first airdrop claim closed on 25 October 2026.",
+  "criteria": "Ended. The claim was for early testnet users and community members.\nAny page that still offers a PROS airdrop claim should be treated as fake.",
+  "socialLinks": {
+   "website": "https://pharos.xyz",
+   "discord": "https://discord.com/invite/pharos",
+   "twitter": "https://x.com/pharos_network",
+   "telegram": "",
+   "github": "",
+   "instagram": ""
+  }
+ }
+]

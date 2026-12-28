@@ -17,6 +17,7 @@ const AdminPage = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [updatingAirdrop, setUpdatingAirdrop] = useState(null);
   const [expandedAirdrop, setExpandedAirdrop] = useState(null);
+  const [importing, setImporting] = useState(false);
   const formRef = useRef(null);
   const updateFormRef = useRef(null);
 
@@ -42,6 +43,7 @@ const AdminPage = () => {
 
   // Format date
   const formatDate = (dateString) => {
+    if (!dateString) return 'Not announced';
     const options = { year: 'numeric', month: 'short', day: 'numeric' };
     return new Date(dateString).toLocaleDateString(undefined, options);
   };
@@ -61,6 +63,37 @@ const AdminPage = () => {
     } catch (err) {
       setError(err.response?.data?.message || 'Failed to create airdrop. Please try again.');
       console.error(err);
+    }
+  };
+
+  // Add every airdrop from a JSON file. Titles that already exist are skipped.
+  const handleImport = async (event) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    await importAirdrops(async () => JSON.parse(await file.text()));
+  };
+
+  // Add the list that ships with the site
+  const handleImportBundledList = () =>
+    importAirdrops(async () => {
+      const response = await fetch('/data/airdrops-2026-12.json');
+      if (!response.ok) throw new Error('Could not load the list.');
+      return response.json();
+    });
+
+  const importAirdrops = async (loadList) => {
+    try {
+      setImporting(true);
+      setError(null);
+      const { created, skipped } = await airdropService.importAirdrops(await loadList());
+      setSuccessMessage(`Added ${created} airdrops, skipped ${skipped} that already exist. No Telegram alerts were sent.`);
+      fetchAirdrops();
+    } catch (err) {
+      setError(err.response?.data?.message || err.message || 'Failed to import airdrops.');
+      console.error(err);
+    } finally {
+      setImporting(false);
     }
   };
 
@@ -244,6 +277,17 @@ const AdminPage = () => {
             >
               Add New Airdrop
             </button>
+            <button
+              onClick={handleImportBundledList}
+              disabled={importing}
+              className="ml-2 border border-indigo-600 text-indigo-600 dark:text-indigo-300 hover:bg-indigo-50 dark:hover:bg-gray-700 disabled:opacity-50 font-bold py-2 px-4 rounded transition-colors"
+            >
+              {importing ? 'Importing…' : 'Import December 2026 list'}
+            </button>
+            <label className="ml-2 cursor-pointer border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 font-bold py-2 px-4 rounded transition-colors">
+              Import JSON file
+              <input type="file" accept="application/json,.json" onChange={handleImport} disabled={importing} className="sr-only" />
+            </label>
           </div>
           <div className="w-full sm:w-auto">
             <div className="relative rounded-md border border-gray-300 dark:border-gray-600 px-3 py-2">
