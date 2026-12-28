@@ -52,6 +52,10 @@ mongoose.connect(process.env.MONGODB_URI)
     } catch (fixError) {
       console.error('Error fixing MongoDB index:', fixError);
     }
+
+    if (process.env.NODE_ENV === 'production') {
+      await require('./scripts/loadDecember2026List')();
+    }
   })
   .catch((error) => {
     console.error('MongoDB connection error:', error);
