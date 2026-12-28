@@ -4,11 +4,10 @@ const mongoose = require('mongoose');
 
 const { Airdrop } = require('../models');
 const airdropService = require('../services/airdropService');
-const cacheService = require('../services/cacheService');
 const logger = require('../utils/logger');
 
 const CHANGE_ID = 'december-2026-list';
-const LIST_FILE = path.join(__dirname, '../../client/public/data/airdrops-2026-12.json');
+const LIST_FILE = path.join(__dirname, '../data/airdrops-2026-12.json');
 
 /**
  * Add the December 2026 airdrops and remove the placeholder "TEST" listing.
@@ -34,7 +33,6 @@ const loadDecember2026List = async () => {
     }
 
     await changes.insertOne({ _id: CHANGE_ID, appliedAt: new Date() });
-    await cacheService.invalidate('airdrops:*');
   } catch (error) {
     logger.error(`Error loading the December 2026 list: ${error.message}`);
   }
