@@ -9,6 +9,7 @@ const AirdropCard = ({ airdrop }) => {
 
   // Format date
   const formatDate = (dateString) => {
+    if (!dateString) return 'Not announced';
     const options = { year: 'numeric', month: 'short', day: 'numeric' };
     return new Date(dateString).toLocaleDateString(undefined, options);
   };

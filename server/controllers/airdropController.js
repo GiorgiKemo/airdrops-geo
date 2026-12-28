@@ -16,7 +16,7 @@ const getAirdrops = async (req, res) => {
       status,
       search,
       page = 1,
-      limit = 50,
+      limit = 200,
       sortBy = 'createdAt',
       sortOrder = -1
     } = req.query;
@@ -300,7 +300,31 @@ const getAirdropsByStatus = async (req, res) => {
   }
 };
 
+/**
+ * @desc    Add many airdrops at once, without Telegram notifications
+ * @route   POST /api/airdrops/import
+ * @access  Private/Admin
+ */
+const importAirdrops = async (req, res) => {
+  const { airdrops } = req.body;
+
+  if (!Array.isArray(airdrops) || airdrops.length === 0 || airdrops.length > 100) {
+    return res.status(400).json({ message: 'Send a list of 1 to 100 airdrops.' });
+  }
+
+  try {
+    const result = await airdropService.importAirdrops(airdrops);
+    res.status(201).json(result);
+  } catch (error) {
+    logger.error(`Error importing airdrops: ${error.message}`);
+    res.status(400).json({ message: error.message });
+  } finally {
+    await cacheService.invalidate('airdrops:*');
+  }
+};
+
 module.exports = {
+  importAirdrops,
   getAirdrops,
   getAirdropById,
   createAirdrop,

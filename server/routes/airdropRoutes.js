@@ -4,6 +4,7 @@ const {
   getAirdrops,
   getAirdropById,
   createAirdrop,
+  importAirdrops,
   updateAirdrop,
   deleteAirdrop,
   getAirdropsByStatus,
@@ -29,6 +30,9 @@ router.route('/:id')
 // Protected admin routes - No validation for admin operations
 router.route('/')
   .post(protect, admin, adminLimiter, createAirdrop);
+
+router.route('/import')
+  .post(protect, admin, adminLimiter, importAirdrops);
 
 router.route('/:id')
   .put(protect, admin, adminLimiter, updateAirdrop)

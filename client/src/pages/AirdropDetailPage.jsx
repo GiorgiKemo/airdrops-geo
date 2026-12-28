@@ -126,6 +126,7 @@ const AirdropDetailPage = () => {
 
   // Format date
   const formatDate = (dateString) => {
+    if (!dateString) return 'Not announced';
     const options = { year: 'numeric', month: 'short', day: 'numeric' };
     return new Date(dateString).toLocaleDateString(undefined, options);
   };
@@ -150,8 +151,8 @@ const AirdropDetailPage = () => {
     <>
       {airdrop && (
         <SEO
-          title={`${airdrop.title} (${airdrop.token}) Airdrop | Claim Free ${airdrop.token} Tokens`}
-          description={`Learn about the ${airdrop.title} crypto airdrop and how to claim free ${airdrop.token} tokens. ${airdrop.description.substring(0, 120)}...`}
+          title={airdrop.token === 'TBA' ? `${airdrop.title} Airdrop | How to Take Part` : `${airdrop.title} (${airdrop.token}) Airdrop | Claim Free ${airdrop.token} Tokens`}
+          description={`Learn about the ${airdrop.title} crypto airdrop and how to ${airdrop.token === 'TBA' ? 'take part' : `claim free ${airdrop.token} tokens`}. ${airdrop.description.substring(0, 120)}...`}
           canonicalUrl={`/airdrops/${id}`}
           type="article"
           keywords={`${airdrop.token} airdrop, ${airdrop.title} crypto, claim ${airdrop.token}, free ${airdrop.token} tokens, cryptocurrency airdrop, ${airdrop.token.toLowerCase()} blockchain, crypto airdrops`}
