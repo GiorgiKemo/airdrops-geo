@@ -189,6 +189,10 @@ mongoose.connect(process.env.MONGODB_URI)
 const userRoutes = require('./routes/userRoutes');
 const trackingRoutes = require('./routes/trackingRoutes');
 const { setCsrfToken } = require('./middleware/csrfMiddleware');
+const { protect, admin } = require('./middleware/authMiddleware');
+
+// Routes that change data need a signed-in admin
+const adminOnly = [protect, admin];
 
 // API Routes
 
@@ -287,7 +291,7 @@ app.get('/api/airdrops/:id', async (req, res) => {
 });
 
 // Create new airdrop
-app.post('/api/airdrops', upload.single('logo'), async (req, res) => {
+app.post('/api/airdrops', adminOnly, upload.single('logo'), async (req, res) => {
   try {
     const airdropData = req.body;
 
@@ -351,7 +355,7 @@ app.post('/api/airdrops', upload.single('logo'), async (req, res) => {
 });
 
 // Update an existing airdrop
-app.put('/api/airdrops/:id', upload.single('logo'), async (req, res) => {
+app.put('/api/airdrops/:id', adminOnly, upload.single('logo'), async (req, res) => {
   try {
     const airdropData = req.body;
     const id = req.params.id;
@@ -525,7 +529,7 @@ app.put('/api/airdrops/:id', upload.single('logo'), async (req, res) => {
 });
 
 // Delete airdrop
-app.delete('/api/airdrops/:id', async (req, res) => {
+app.delete('/api/airdrops/:id', adminOnly, async (req, res) => {
   try {
     const id = req.params.id;
     console.log(`Deleting airdrop with ID: ${id}`);
@@ -578,7 +582,7 @@ app.delete('/api/airdrops/:id', async (req, res) => {
 });
 
 // Add an update to an airdrop
-app.post('/api/airdrops/:id/updates', async (req, res) => {
+app.post('/api/airdrops/:id/updates', adminOnly, async (req, res) => {
   try {
     console.log(`Adding update to airdrop with ID: ${req.params.id}`);
     const { content, skipTelegramNotification } = req.body;
@@ -688,7 +692,7 @@ app.post('/api/airdrops/:id/updates', async (req, res) => {
 });
 
 // Reset view data
-app.post('/api/reset-views', async (req, res) => {
+app.post('/api/reset-views', adminOnly, async (req, res) => {
   try {
     await View.deleteMany({});
     await Airdrop.updateMany({}, { $set: { views: 0 } });
@@ -820,7 +824,7 @@ app.get('/api/check-airdrop/:id', async (req, res) => {
 });
 
 // Add an endpoint to fix the MongoDB index issue
-app.get('/api/fix-index', async (req, res) => {
+app.get('/api/fix-index', adminOnly, async (req, res) => {
   try {
     console.log('Running index fix from API endpoint...');
 
