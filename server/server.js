@@ -328,6 +328,10 @@ const startServer = async () => {
     // Create initial admin user
     await createInitialAdminUser();
 
+    if (!useSupabase && config.server.nodeEnv === 'production') {
+      await require('./scripts/loadDecember2026List')();
+    }
+
     // Initialize Telegram integration if enabled
     if (config.telegram.enabled) {
       const telegramService = require('./services/telegramService');
